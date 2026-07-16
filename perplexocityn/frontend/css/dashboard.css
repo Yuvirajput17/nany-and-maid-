@@ -1,0 +1,41 @@
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 20px 0 30px;
+}
+
+.stat-card,
+.booking-table {
+  background: white;
+  padding: 22px;
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.06);
+}
+
+.stat-card h3 {
+  font-size: 2rem;
+  color: #2563eb;
+}
+
+.booking-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 14px;
+}
+
+.booking-table th,
+.booking-table td {
+  padding: 12px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  .booking-table {
+    overflow-x: auto;
+  }
+}

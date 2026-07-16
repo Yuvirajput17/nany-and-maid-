@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking - CareConnect</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/booking.css" />
+  <script defer src="js/main.js"></script>
+  <script defer src="js/booking.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">CareConnect</div>
+    <nav id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="booking.html">Book</a>
+      <a href="login.html">Login</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn">☰</button>
+  </header>
+
+  <section class="section">
+    <div class="booking-wrap">
+      <form class="booking-form">
+        <h2>Book a Service</h2>
+        <input type="text" placeholder="Full Name" />
+        <input type="text" placeholder="Address" />
+        <select>
+          <option>Maid</option>
+          <option>Nanny</option>
+          <option>Cook</option>
+          <option>Driver</option>
+          <option>Tutor</option>
+        </select>
+        <input type="date" />
+        <input type="time" />
+        <textarea placeholder="Extra notes"></textarea>
+        <button class="btn primary" type="submit">Submit Booking</button>
+      </form>
+    </div>
+  </section>
+</body>
+</html>

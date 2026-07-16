@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - CareConnect</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">CareConnect</div>
+    <nav id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="booking.html">Book</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn">☰</button>
+  </header>
+
+  <section class="section">
+    <h2>Dashboard</h2>
+
+    <div class="stats-grid">
+      <div class="stat-card"><h3>12</h3><p>Total Bookings</p></div>
+      <div class="stat-card"><h3>5</h3><p>Pending</p></div>
+      <div class="stat-card"><h3>7</h3><p>Completed</p></div>
+    </div>
+
+    <div class="booking-table">
+      <h3>Recent Bookings</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>Provider</th>
+            <th>Date</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Maid</td>
+            <td>Anita Sharma</td>
+            <td>2026-07-16</td>
+            <td>Pending</td>
+          </tr>
+          <tr>
+            <td>Nanny</td>
+            <td>Rina Das</td>
+            <td>2026-07-18</td>
+            <td>Accepted</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</body>
+</html>
